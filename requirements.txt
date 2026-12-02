@@ -1,0 +1,7 @@
+langchain==1.5.2
+langchain-openai==1.8.5
+langgraph==1.2.25
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-dotenv==1.2.4
+pydantic-settings==2.16.3
